@@ -1,0 +1,108 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="240"
+     viewBox="0 0 1200 240">
+
+  <defs>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08090c"/>
+      <stop offset="100%" stop-color="#17142b"/>
+    </linearGradient>
+
+    <radialGradient id="light">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="text">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+
+    <clipPath id="frame">
+      <rect width="1200" height="240" rx="22"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <rect width="1200" height="240" fill="url(#bg)"/>
+
+    <ellipse cx="960" cy="120" rx="340" ry="220" fill="url(#light)">
+      <animate attributeName="opacity"
+               values=".4;1;.4"
+               dur="6s"
+               repeatCount="indefinite"/>
+    </ellipse>
+
+    <g fill="none" stroke="#a5b4fc" stroke-width="1" opacity=".65">
+
+      <ellipse cx="960" cy="120" rx="125" ry="38">
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="0 960 120"
+                          to="360 960 120"
+                          dur="18s"
+                          repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="960" cy="120" rx="125" ry="65">
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="120 960 120"
+                          to="480 960 120"
+                          dur="23s"
+                          repeatCount="indefinite"/>
+      </ellipse>
+
+      <ellipse cx="960" cy="120" rx="125" ry="85">
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="240 960 120"
+                          to="600 960 120"
+                          dur="30s"
+                          repeatCount="indefinite"/>
+      </ellipse>
+
+      <circle cx="960" cy="120" r="100" stroke-dasharray="4 10"/>
+
+    </g>
+
+    <circle cx="960" cy="120" r="18" fill="#818cf8">
+      <animate attributeName="r"
+               values="15;23;15"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="960" cy="120" r="7" fill="#ffffff"/>
+
+    <text x="65" y="65"
+          font-size="13"
+          letter-spacing="4"
+          fill="#a5b4fc"
+          font-family="Arial, Helvetica, sans-serif">
+      SELECTED WORK
+    </text>
+
+    <text x="65" y="133"
+          font-size="55"
+          font-weight="700"
+          letter-spacing="-2"
+          fill="url(#text)"
+          font-family="Arial, Helvetica, sans-serif">
+      Ideas, engineered.
+    </text>
+
+    <text x="65" y="175"
+          font-size="18"
+          fill="#a1a1aa"
+          font-family="Arial, Helvetica, sans-serif">
+      Exploring real-world problems through artificial intelligence.
+    </text>
+
+  </g>
+
+</svg>
