@@ -1,313 +1,316 @@
 
-<!-- ================= ANIMATED HERO ================= -->
+<!-- ====================================================== -->
+<!--                 KRISHNAKANTH S                         -->
+<!--              GITHUB PROFILE README                     -->
+<!-- ====================================================== -->
+
+<!-- ANIMATED HEADER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:020617,50:312e81,100:0891b2&text=KRISHNAKANTH%20S&fontSize=48&fontColor=FFFFFF&stroke=22D3EE&strokeWidth=1&animation=fadeIn&desc=Artificial%20Intelligence%20%7C%20Data%20Science&descSize=18&descAlignY=75"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,75:1d4ed8,100:0891b2&height=240&section=header&text=KRISHNAKANTH%20S&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Software%20Engineering&descAlignY=54&descSize=16" alt="Krishnakanth S"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Aspiring+AI+Engineer;Data+Science+%26+Machine+Learning;Building+Intelligent+AI+Agents;Exploring+Deep+Learning+%26+Computer+Vision;Turning+Ideas+into+Intelligent+Solutions"/>
+<a href="https://github.com/KRISH-FSD">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=0891B2&center=true&vCenter=true&width=750&height=45&lines=Aspiring+AI+Engineer+%26+Data+Scientist;Machine+Learning+%26+Deep+Learning;Computer+Vision+%26+Intelligent+Agents;Building+Real-World+AI+Applications;Learning+Today.+Engineering+Tomorrow." alt="Animated Introduction"/>
+</a>
 
-<br/>
+<p>
+Building intelligent systems at the intersection of data, artificial intelligence and software engineering.
+</p>
 
+<a href="https://krishnakanth.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/krishnakanthsivakumar">
-<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:krishsivakumar31@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/KRISH-FSD?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=KRISH-FSD&label=PROFILE+VISITORS&color=0891b2&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/KRISH-FSD?label=Followers&style=flat-square&color=6366f1"/>
+<img src="https://komarev.com/ghpvc/?username=KRISH-FSD&label=Profile%20Views&color=0891b2&style=flat-square" alt="Profile Views"/>
 
 </div>
 
----
+<!-- ANIMATED DIVIDER -->
 
-<!-- ================= ABOUT ME ================= -->
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,50:6366f1,100:0891b2&height=2"/>
 
-## ◈ About Me
+<!-- ABOUT SECTION -->
 
-<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer Animation"/>
+## 01 / About Me
 
-I am a **BCA graduate from SASTRA University** with a strong interest in Artificial Intelligence, Data Science and intelligent software development.
+I am a **Computer Applications graduate from SASTRA University** with a strong foundation in Python, Machine Learning, Deep Learning and full-stack application development.
 
-My focus is on transforming data into meaningful insights and building AI-powered applications that solve real-world problems.
+I enjoy exploring how artificial intelligence can solve practical problems, from predictive analytics and computer vision to intelligent research agents and AI-powered applications.
 
-- 🎓 BCA — SASTRA University, 2026
-- 🧠 Artificial Intelligence & Machine Learning
-- 👁️ Exploring Deep Learning and Computer Vision
-- 🤖 Building intelligent agents and LLM-powered applications
-- 🏆 Award-winning hackathon projects
-- 🚀 Working towards production-ready AI systems
+My goal is to develop scalable, reliable and meaningful AI solutions while continuously strengthening my engineering fundamentals.
 
-<br clear="both"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+**CURRENT FOCUS**
 
-<!-- ================= ACHIEVEMENTS ================= -->
+- Artificial Intelligence
+- Applied Machine Learning
+- Deep Learning
+- Computer Vision
+- Intelligent AI Agents
+- AI Application Engineering
 
-## ◈ Achievement Highlights
+</td>
+
+<td width="50%" valign="top">
+
+**BACKGROUND**
+
+- BCA — SASTRA University
+- Graduation — 2026
+- Award-winning hackathon projects
+- Web development internship
+- Python for Data Science — NPTEL Silver
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ACHIEVEMENTS SECTION -->
+
+## 02 / Recognition & Achievements
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%">
 
-### 🥈
+<td width="33%" align="center">
 
-**1st Runner-Up**
+<img src="https://img.shields.io/badge/01-RUNNER%20UP-0891B2?style=for-the-badge"/>
 
-OCTS Hackathon
+<h3>OCTS Hackathon</h3>
 
-Botzy AI
+<b>Botzy AI</b>
 
-`Most Impactful Solution`
+First Runner-Up
 
-</td>
-<td align="center" width="33%">
-
-### 🏆
-
-**First Prize**
-
-SASTRA Tech Fest 2025
-
-AgroIQ AI
-
-`AI Innovation`
+Most Impactful Solution
 
 </td>
-<td align="center" width="33%">
 
-### 🎖️
+<td width="33%" align="center">
 
-**NPTEL Silver**
+<img src="https://img.shields.io/badge/02-FIRST%20PRIZE-0891B2?style=for-the-badge"/>
 
-IIT Madras
+<h3>SASTRA Tech Fest</h3>
 
-Python for Data Science
+<b>AgroIQ AI</b>
 
-`77% Score`
+First Prize — 2025
+
+AI for Agriculture
 
 </td>
+
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/03-SILVER-0891B2?style=for-the-badge"/>
+
+<h3>NPTEL · IIT Madras</h3>
+
+<b>Python for Data Science</b>
+
+Silver Certificate
+
+77% Score
+
+</td>
+
 </tr>
 </table>
 
-</div>
-
----
-
-<!-- ================= TECHNICAL ARSENAL ================= -->
-
-## ◈ Technical Arsenal
-
-### Artificial Intelligence & Data Science
-
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
-![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![OpenCV](https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=for-the-badge&logoColor=white)
-
-### Generative AI & Intelligent Agents
-
-![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge&logo=openai&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-0F172A?style=for-the-badge)
-![NLP](https://img.shields.io/badge/Natural_Language_Processing-0F172A?style=for-the-badge)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0F172A?style=for-the-badge)
-
-### Application Engineering
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,flask,fastapi&perline=8"/>
-</div>
-
-### Database, Automation & Deployment
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mysql,redis,postgres,docker,git,github,vercel&perline=8"/>
 </div>
 
 <br/>
 
-![Playwright](https://img.shields.io/badge/Playwright-0F172A?style=for-the-badge&logo=playwright&logoColor=45ba4b)
-![Railway](https://img.shields.io/badge/Railway-0F172A?style=for-the-badge&logo=railway&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-0F172A?style=for-the-badge)
+<!-- TECH STACK SECTION -->
 
----
+## 03 / Technology Stack
 
-<!-- ================= AI EXPERTISE ================= -->
+<div align="center">
 
-## ◈ My Engineering Focus
+### Programming & Data Science
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=python,java,mysql&theme=dark" alt="Programming Languages"/>
 
-### 01 — Data Science
+<br/><br/>
 
-- Exploratory Data Analysis
-- Data Preprocessing
-- Feature Engineering
-- Statistical Analysis
-- Model Selection & Evaluation
-- Hyperparameter Tuning
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF"/>
+<img src="https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=F37626"/>
 
-</td>
-<td width="50%" valign="top">
+### Machine Learning & Computer Vision
 
-### 02 — Deep Learning
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark" alt="AI Frameworks"/>
 
-- Artificial Neural Networks
-- Convolutional Neural Networks
-- Transfer Learning
-- Autoencoders
-- Object Detection Architectures
-- Image Classification
+<br/><br/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/Artificial_Neural_Networks-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/CNN-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Transfer_Learning-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Autoencoders-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/MediaPipe-0F172A?style=flat-square"/>
 
-### 03 — Generative AI
+### Generative AI & Automation
 
-- Local Large Language Models
-- LLM API Integration
-- AI Agent Development
-- Intelligent Data Extraction
-- Exploring RAG Systems
+<img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Whisper-0F172A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Playwright-0F172A?style=for-the-badge&logo=playwright"/>
 
-</td>
-<td width="50%" valign="top">
+### Application Development
 
-### 04 — AI Application Engineering
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,flask,fastapi&theme=dark&perline=8" alt="Application Development"/>
 
-- REST API Development
-- Real-Time Web Applications
-- Browser Automation
-- Database Integration
-- AI Model Integration
+### Databases & Developer Tools
 
-</td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,git,github,vercel,vscode&theme=dark&perline=8" alt="Developer Tools"/>
 
----
+</div>
 
-<!-- ================= FEATURED PROJECTS ================= -->
+<br/>
 
-## ◈ Featured Innovations
+<!-- FEATURED PROJECTS -->
+
+## 04 / Selected Projects
+
+A collection of applications built around real-world challenges, intelligent automation and applied artificial intelligence.
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🤖 Botzy AI
+<h3>01 — Botzy AI</h3>
 
-**Intelligent Business Research Agent**
+**AI Business Research Agent**
 
-![AI Agents](https://img.shields.io/badge/AI-Agents-6366f1?style=flat-square)
-![Award](https://img.shields.io/badge/Hackathon-Runner_Up-F59E0B?style=flat-square)
+<img src="https://img.shields.io/badge/AI%20Agents-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Award%20Winning-6366F1?style=flat-square"/>
 
-An AI-powered platform that discovers, extracts and verifies business information across 17+ online sources.
+An intelligent research platform that discovers, aggregates and verifies business information across 17+ online sources.
 
-**Key Features**
+**Core capabilities**
 
-- Multi-source business discovery
-- Automated browser research
+- Automated business research
+- Multi-source data extraction
 - Cross-source verification
-- Intelligent data deduplication
+- Data deduplication
 - Local LLM integration
 
 `Python` `React` `Redis` `Ollama` `Playwright`
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🎯 HIRE IQ
+<h3>02 — HIRE IQ</h3>
 
 **AI Career Readiness Platform**
 
-![NLP](https://img.shields.io/badge/AI-NLP-0891b2?style=flat-square)
-![Vision](https://img.shields.io/badge/Computer-Vision-6366f1?style=flat-square)
+<img src="https://img.shields.io/badge/NLP-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-6366F1?style=flat-square"/>
 
-An intelligent career platform that helps candidates improve their resumes and interview performance.
+An intelligent platform designed to improve candidate readiness through AI-powered resume analysis and mock interviews.
 
-**Key Features**
+**Core capabilities**
 
 - ATS resume analysis
+- Job description matching
 - AI mock interviews
-- Skill-gap identification
 - Speech and posture analysis
 - Personalized career insights
 
-`Python` `React` `Whisper` `OpenCV` `NLP`
+`Python` `React` `OpenCV` `Whisper` `spaCy`
 
 </td>
+
 </tr>
+
 <tr>
+
 <td width="50%" valign="top">
 
-### 🌱 AgroIQ AI
+<h3>03 — AgroIQ AI</h3>
 
-**Intelligent Agriculture Platform**
+**AI-Powered Agriculture Platform**
 
-![ML](https://img.shields.io/badge/Machine-Learning-16a34a?style=flat-square)
-![Winner](https://img.shields.io/badge/Hackathon-Winner-F59E0B?style=flat-square)
+<img src="https://img.shields.io/badge/Machine%20Learning-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/First%20Prize-6366F1?style=flat-square"/>
 
-AI-driven agricultural decision support for modern farming.
+An intelligent agricultural platform supporting data-driven farming decisions.
 
-**Key Features**
+**Core capabilities**
 
-- Plant disease detection
+- Plant disease classification
 - Crop recommendation
 - Crop yield analytics
-- Weather-based insights
+- Weather insights
 
-`Python` `TensorFlow` `Scikit-learn` `React`
+`Python` `TensorFlow` `Scikit-learn`
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🫀 CardioVision
+<h3>04 — CardioVision AI</h3>
 
-**Multimodal AI Healthcare Project**
+**Multimodal Healthcare AI**
 
-![Multimodal](https://img.shields.io/badge/Multimodal-AI-DC2626?style=flat-square)
+<img src="https://img.shields.io/badge/Multimodal%20AI-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hackathon-6366F1?style=flat-square"/>
 
-A hackathon project exploring the application of multimodal AI in cardiovascular healthcare.
+A healthcare-focused hackathon project exploring multimodal artificial intelligence and interactive cardiovascular visualization.
 
-**Project Focus**
+**Project focus**
 
-- Multimodal AI
-- Healthcare technology
+- Multimodal AI applications
+- Cardiovascular healthcare
 - Interactive 3D visualization
-- Intelligent application development
+- Intelligent user interfaces
 
-`AI` `Python` `3D Visualization`
+`Python` `TypeScript` `AI`
+
+<a href="https://github.com/KRISH-FSD/CardioVision-AI-Hackathon">
+View Repository
+</a>
 
 </td>
+
 </tr>
+
 <tr>
+
 <td width="50%" valign="top">
 
-### 👁️ VisionTrack AI
+<h3>05 — VisionTrack AI</h3>
 
-**Computer Vision — Person Retrieval**
+**Computer Vision Research Project**
 
-A computer vision project exploring person identification and retrieval from CCTV footage.
+<img src="https://img.shields.io/badge/Computer%20Vision-0891B2?style=flat-square"/>
 
-**Key Features**
+A computer vision system exploring person retrieval from recorded video footage.
+
+**Core capabilities**
 
 - Video processing
 - Face embedding extraction
@@ -317,180 +320,218 @@ A computer vision project exploring person identification and retrieval from CCT
 `Python` `OpenCV` `ArcFace` `RetinaFace`
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🌐 THETA 2K26
+<h3>06 — THETA 2K26</h3>
 
-**Official University Fest Website**
+**University Techno-Management Fest**
+
+<img src="https://img.shields.io/badge/Web%20Engineering-0891B2?style=flat-square"/>
 
 Official website for SASTRA University's techno-management festival.
 
-**Key Features**
+**Project focus**
 
-- Interactive web experiences
-- Animated user interfaces
-- 3D web elements
+- Interactive frontend development
+- Modern web animations
+- Responsive design
+- Interactive 3D elements
 
 `TypeScript` `GSAP` `Three.js` `CSS`
 
 </td>
+
 </tr>
 </table>
 
 <div align="center">
 
 <a href="https://github.com/KRISH-FSD?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br/>
 
-<!-- ================= CURRENT LEARNING ================= -->
+<!-- AI LEARNING LAB -->
 
-## ◈ Currently Learning
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Learning.+Building.+Improving.;From+Machine+Learning+to+AI+Engineering.;One+Concept.+One+Experiment.+Every+Day."/>
-
-</div>
-
-| Learning Area | Current Focus | Status |
-|:---|:---|:---|
-| Machine Learning | Real-world datasets, model evaluation | 🟢 Practicing |
-| Deep Learning | ANN, CNN, transfer learning | 🟢 Practicing |
-| Computer Vision | OpenCV, image processing, detection | 🔵 Learning |
-| Object Detection | R-CNN, YOLO, DETR | 🔵 Exploring |
-| Generative AI | Local LLMs and AI agents | 🟢 Practicing |
-| RAG & Vector Databases | Retrieval and knowledge systems | 🟡 Exploring |
-| MLOps | Deployment, monitoring, pipelines | 🟡 Next Focus |
-
----
-
-<!-- ================= ENGINEERING WORKFLOW ================= -->
-
-## ◈ How I Approach AI Projects
-
-```text
-  PROBLEM UNDERSTANDING
-           │
-           ▼
-     DATA COLLECTION
-           │
-           ▼
-  DATA CLEANING & EDA
-           │
-           ▼
-    FEATURE ENGINEERING
-           │
-           ▼
-     MODEL DEVELOPMENT
-           │
-           ▼
-     MODEL EVALUATION
-           │
-           ▼
-    APPLICATION & API
-           │
-           ▼
-  DEPLOYMENT & MONITORING
-```
-
----
-
-<!-- ================= EXPERIENCE ================= -->
-
-## ◈ Professional Experience
-
-### Web Development Intern
-
-**Learn Flu EdTech** | June 2024 – August 2024
-
-- Contributed to a live web development project.
-- Worked on frontend implementation and backend integration.
-- Gained practical experience in application development.
-
----
-
-<!-- ================= CERTIFICATIONS ================= -->
-
-## ◈ Education & Certifications
-
-| Qualification | Institution | Achievement |
-|:---|:---|:---|
-| Bachelor of Computer Applications | SASTRA University | 2023 – 2026 |
-| Python for Data Science | NPTEL – IIT Madras | Silver · 77% |
-| Python Programming Workshop | IIT Madras – Mechanica | 2024 |
-
----
-
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-## ◈ GitHub Performance
+## 05 / AI Learning Lab
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KRISH-FSD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&rank_icon=github"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KRISH-FSD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=KRISH-FSD&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=0891B2&center=true&vCenter=true&width=700&lines=Understand+the+Concept.;Implement+from+Scratch.;Experiment+with+Real+Data.;Evaluate.+Improve.+Repeat." alt="Learning Philosophy"/>
 
 </div>
 
----
+I document my learning through practical implementations, experiments and Jupyter notebooks.
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+| Domain | Concepts & Implementations |
+| :--- | :--- |
+| **Machine Learning** | Regression, classification, ensemble learning, model evaluation |
+| **Data Science** | EDA, preprocessing, feature engineering, statistical analysis |
+| **Deep Learning** | ANN, CNN, transfer learning, autoencoders |
+| **Computer Vision** | OpenCV, image processing, object detection |
+| **Generative AI** | Local LLMs, API integration, AI agents |
+| **Exploring Next** | RAG, vector databases, MLOps |
 
-## ◈ Development Activity
+### Selected Learning Repositories
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+**OpenCV Hands-On**
+
+Practical experiments with image processing and computer vision using Python and OpenCV.
+
+<a href="https://github.com/KRISH-FSD/DL_OpenCV-Hands-On">
+<img src="https://img.shields.io/badge/View%20Notebook-0891B2?style=flat-square&logo=jupyter&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+**Deep Learning — Autoencoders**
+
+Exploring image reconstruction and denoising using convolutional autoencoders and the MNIST dataset.
+
+<a href="https://github.com/KRISH-FSD/DeepLearning_Autoencoders_MNIST">
+<img src="https://img.shields.io/badge/View%20Notebook-0891B2?style=flat-square&logo=jupyter&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+<!-- AI ENGINEERING WORKFLOW -->
+
+## 06 / Engineering Approach
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KRISH-FSD&bg_color=0d1117&color=22d3ee&line=818cf8&point=ffffff&area=true&area_color=312e81&hide_border=true&custom_title=Engineering%20Activity"/>
+<img src="https://img.shields.io/badge/01-UNDERSTAND-172554?style=for-the-badge"/>
+
+↓
+
+<img src="https://img.shields.io/badge/02-PREPARE%20DATA-1E3A8A?style=for-the-badge"/>
+
+↓
+
+<img src="https://img.shields.io/badge/03-EXPLORE%20%26%20ENGINEER-1D4ED8?style=for-the-badge"/>
+
+↓
+
+<img src="https://img.shields.io/badge/04-TRAIN%20%26%20EVALUATE-0369A1?style=for-the-badge"/>
+
+↓
+
+<img src="https://img.shields.io/badge/05-INTEGRATE%20%26%20DEPLOY-0891B2?style=for-the-badge"/>
+
+↓
+
+<img src="https://img.shields.io/badge/06-MONITOR%20%26%20IMPROVE-0F766E?style=for-the-badge"/>
 
 </div>
 
----
+<br/>
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
+<!-- EXPERIENCE -->
 
-## ◈ Contribution Animation
+## 07 / Professional Experience
+
+### Learn Flu EdTech
+
+**Web Development Intern**
+
+`June 2024 — August 2024`
+
+- Contributed to the development of a live web application.
+- Implemented frontend components and basic backend integrations.
+- Gained practical experience in collaborative software development.
+
+<br/>
+
+<!-- EDUCATION -->
+
+## 08 / Education & Certifications
+
+| Qualification | Institution | Year |
+| :--- | :--- | :--- |
+| Bachelor of Computer Applications | SASTRA University | 2023–2026 |
+| Python for Data Science — Silver, 77% | NPTEL · IIT Madras | Certification |
+| Python Programming Workshop | IIT Madras · Mechanica | 2024 |
+
+<br/>
+
+<!-- GITHUB STATISTICS -->
+
+## 09 / GitHub Overview
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KRISH-FSD/KRISH-FSD/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KRISH-FSD/KRISH-FSD/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KRISH-FSD/KRISH-FSD/output/github-contribution-grid-snake.svg"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=KRISH-FSD&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8"/>
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=KRISH-FSD&show_icons=true&theme=default&hide_border=true&title_color=0369A1&icon_color=0891B2"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=KRISH-FSD&show_icons=true&hide_border=true" alt="GitHub Statistics"/>
 </picture>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=KRISH-FSD&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8"/>
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=KRISH-FSD&layout=compact&theme=default&hide_border=true&title_color=0369A1"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=KRISH-FSD&layout=compact&hide_border=true" alt="Top Languages"/>
+</picture>
+
+<br/><br/>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KRISH-FSD&theme=github-dark-blue&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+<source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=KRISH-FSD&theme=default&hide_border=true&ring=0891B2&fire=0891B2&currStreakLabel=0891B2"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=KRISH-FSD&hide_border=true" alt="GitHub Streak Statistics"/>
+</picture>
+
+<br/>
+
+<sub>Statistics are generated dynamically from GitHub account activity.</sub>
 
 </div>
 
----
+<br/>
 
-<!-- ================= CONNECT ================= -->
+<!-- CONTACT -->
+
+## 10 / Let's Connect
 
 <div align="center">
 
-## ◈ Let's Build Something Intelligent
+<h3>Interested in building intelligent solutions?</h3>
 
-I'm interested in collaborating on Artificial Intelligence,
-Machine Learning, Computer Vision and intelligent applications.
+Open to professional opportunities, collaborative projects and technical discussions in Artificial Intelligence, Machine Learning and Software Engineering.
+
+<br/>
+
+<a href="https://krishnakanth.vercel.app/">
+<img src="https://img.shields.io/badge/Visit%20Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <a href="https://www.linkedin.com/in/krishnakanthsivakumar">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:krishsivakumar31@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Send%20an%20Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### "Learn continuously. Build intelligently. Solve meaningfully."
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1800&color=0891B2&center=true&vCenter=true&width=750&lines=Curiosity+drives+learning.;Engineering+turns+knowledge+into+impact.;Always+learning.+Always+building." alt="Closing Message"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:020617,50:312e81,100:0891b2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,75:1d4ed8,100:0891b2&height=120&section=footer"/>
 
 </div>
