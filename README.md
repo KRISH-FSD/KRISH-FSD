@@ -1,18 +1,114 @@
-# 💫 About Me:
-Hi, I'm KRISHNAKANTH S 👋<br><br>🎓 BCA Student<br>💻 Full-Stack Developer (React, Flask, Python)<br>☕ Java & DSA Learner<br>🤖 Aspiring AI Engineer<br>🚀 Building projects in AI, Agriculture Technology, and Career Development Platforms<br>📚 Passionate about learning, problem-solving, and software development<br><br>Tech Stack: HTML, CSS, JavaScript, React, Python, Flask, Java, SQL, Git, GitHub
+<!-- Animated Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Krishnakanth%20S&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Aspiring%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Krishnakanth S Header" />
 
+  <br />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/krishnakanthsivakumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishsivakumar31@gmail.com) 
+  <!-- Animated Typing Subtitle -->
+  <a href="https://github.com/KRISH-FSD">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+(React+%E2%80%A2+Flask+%E2%80%A2+Python);Aspiring+AI+%26+Computer+Vision+Engineer;Java+%26+Data+Structures+Learner;Building+in+AI+%E2%80%A2+AgriTech+%E2%80%A2+Career+Platforms" alt="Typing SVG" />
+  </a>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=KRISH-FSD&theme=codeSTACKr&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=KRISH-FSD&theme=codeSTACKr&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KRISH-FSD&theme=codeSTACKr&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+  <br /><br />
+
+  <!-- Minimal Action Links -->
+  <a href="https://www.linkedin.com/in/krishnakanthsivakumar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:krishsivakumar31@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/KRISH-FSD">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=KRISH-FSD&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
+</div>
+
+<br />
+
+<!-- Two-Column Bento Overview -->
+<table width="100%">
+  <tr>
+    <td width="52%" valign="top">
+
+### Profile
+
+```python
+class Developer:
+    name = "Krishnakanth S"
+    degree = "BCA Student"
+    roles = ["Full-Stack Developer", "Aspiring AI Engineer"]
+    core_stack = ["React", "Flask", "Python", "Java"]
+    learning = ["DSA", "Deep Learning", "OpenCV"]
+    focus = [
+        "Artificial Intelligence",
+        "Agriculture Technology",
+        "Career Development Platforms",
+    ]
+```
+
+</td>
+    <td width="48%" valign="top">
+
+### Focus Areas
+
+| Domain | What I Build & Explore |
+| :--- | :--- |
+| **AI & Computer Vision** | Deep learning workflows, OpenCV detection pipelines, and applied ML models |
+| **Agriculture Technology** | Practical software & intelligent tools tailored for modern farming needs |
+| **Career Platforms** | Full-stack web applications empowering students and job seekers |
+| **Core CS & DSA** | Problem-solving, algorithms, and clean object-oriented design in Java |
+
+</td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Tech Stack -->
+<div align="center">
+
+### Tech Stack
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,flask,opencv,mysql,firebase,vercel,git,github&perline=7" alt="Tech Stack Icons" />
+
+<br /><br />
+
+<sub>
+  <strong>Languages:</strong> Python, Java, JavaScript, HTML5, CSS3, SQL &nbsp;&bull;&nbsp;
+  <strong>Frameworks &amp; Vision:</strong> React, Flask, OpenCV &nbsp;&bull;&nbsp;
+  <strong>Data &amp; Tooling:</strong> MySQL, Firebase, Vercel, Git, GitHub
+</sub>
+
+</div>
+
+<br />
 
 ---
-[![](https://komarev.com/ghpvc/?username=KRISH-FSD&icon=0&color=7)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- GitHub Analytics -->
+<div align="center">
+
+### GitHub Analytics
+
+<br />
+
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=KRISH-FSD&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=0EA5E9&text_color=8B949E&include_all_commits=true&count_private=true" alt="KRISH-FSD GitHub Stats" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=KRISH-FSD&layout=compact&theme=transparent&hide_border=true&title_color=0EA5E9&text_color=8B949E" alt="KRISH-FSD Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=KRISH-FSD&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=8B949E&dates=8B949E&currStreakNum=0EA5E9&sideNums=8B949E" alt="KRISH-FSD Streak Stats" />
+
+<br /><br />
+
+<img src="https://ghchart.rshah.org/0EA5E9/KRISH-FSD" width="90%" alt="KRISH-FSD Contribution Graph" />
+
+</div>
+
+<br />
+
+<!-- Animated Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
